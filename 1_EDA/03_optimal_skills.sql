@@ -27,7 +27,7 @@ HAVING
     COUNT(sjd.job_id) >= 100
 ORDER BY
     optimal_score DESC
-LIMIT 25;
+LIMIT 20;
 
 /*Here's a breakdown of the most optimal skills for Data Engineers, based on both high demand and high salaries:
 
