@@ -5,6 +5,6 @@ The following projects are a collections of SQL projects that I have workde on t
 ## Projects
 ### [1. EDA](/1_EDA/) - Exploratory Data Analysis w/ SQL: Job Market Analytics
 
-![EDA Project Overview](./Images/EDA_IMG.png)
+![EDA Project Overview](./Images/1_1_Project1_EDA.png)
 
 SQL-driven analysis of data enineer job market trends using advanced quering techniques.
